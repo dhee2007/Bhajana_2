@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="kn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sreedevi Bhajana Mandala</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="om">🪔　🌸　🪔</div>
+  <h1>Sreedevi Bhajana Mandala</h1>
+  <h2>ಭಕ್ತಿ ಗೀತೆಗಳ ಸಂಗಮ</h2>
+  <div class="orn">✦ ─── ❀ ─── ✦</div>
+  <p class="count">100 Bhajana Songs · 100 ಭಕ್ತಿಗೀತೆಗಳು</p>
+</header>
+<main>
+  <div class="tools">
+    <input id="search" type="search" placeholder="Search song / ಭಜನೆ ಹುಡುಕಿ..." aria-label="Search songs">
+    <span id="count">100 songs</span>
+  </div>
+  <p class="hint">ಪ್ರತಿ ಭಜನೆಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ತೆರೆಯಬಹುದು. · Each Bhajana opens separately.</p>
+  <section id="list" class="list" aria-live="polite"></section>
+</main>
+<footer>🪔 🌸 || ಶ್ರೀದೇವಿ ನಮಃ || 🌸 🪔
+  <p>Let the divine melody fill our hearts with peace and devotion.</p>
+  <small>© 2026 Sreedevi Bhajana Mandala</small>
+</footer>
+<div id="viewer" class="viewer" hidden>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="vtitle">
+    <button id="close" class="close" aria-label="Close">✕</button>
+    <div class="vtitle" id="vtitle"></div>
+    <div class="vsub" id="vsub"></div>
+    <div class="scroll"><img id="pageimg" alt="Original Bhajana page from the shared PDF"></div>
+    <div class="nav"><button id="prev">← Previous song</button><button id="next">Next song →</button></div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body></html>
